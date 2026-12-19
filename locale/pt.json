@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ditado por voz em tempo real",
+    "description": "Adiciona um microfone ao compositor para ditar em português do Brasil ou de Portugal, além de outras línguas. Enquanto você fala, as palavras reconhecidas aparecem em tempo real acima do compositor; ao parar, o texto é inserido no rascunho. Usa o ElevenLabs Scribe em tempo real com a sua própria chave de API, validada ao salvar, guardada pelo serviço de credenciais do Harness e nunca exibida novamente depois de salva. É necessária uma chave da ElevenLabs e conexão com a internet; o áudio é enviado à ElevenLabs."
+  }
+}

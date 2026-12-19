@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Real-time voice dictation",
+    "description": "Adds a microphone to the composer for dictating in Brazilian or European Portuguese and other languages. Recognized words stream live above the composer; when you stop, the text is inserted into the draft. Uses ElevenLabs Scribe realtime with your own API key, validated when saved, kept by the Harness credentials service and never shown again after saving. An ElevenLabs key and internet connection are required; audio is sent to ElevenLabs."
+  }
+}

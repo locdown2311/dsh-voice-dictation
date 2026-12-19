@@ -1,0 +1,44 @@
+{
+  "name": "@local/voice-dictation",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Real-time voice dictation for the composer powered by ElevenLabs Scribe, with Portuguese first.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/locdown2311/dsh-voice-dictation.git"
+  },
+  "homepage": "https://github.com/locdown2311/dsh-voice-dictation#readme",
+  "bugs": {
+    "url": "https://github.com/locdown2311/dsh-voice-dictation/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/host.test.mjs test/client.test.mjs"
+  },
+  "engines": { "dsh": "^0.3.0-rc.4" }
+}
