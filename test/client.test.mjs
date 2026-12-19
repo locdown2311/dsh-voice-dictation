@@ -5,7 +5,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const directory = path.dirname(fileURLToPath(import.meta.url))
-const source = fs.readFileSync(path.join(directory, '..', 'client.js'), 'utf8')
+const source = fs.readFileSync(path.join(directory, '..', 'client.js'), 'utf8').replace(/\r\n/g, '\n')
 const marker = "    return {\n      inject: ['slots', 'locale'],"
 assert.ok(source.includes(marker), 'client export marker changed; update the instrumentation in this test')
 const exposed = [

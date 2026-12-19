@@ -38,6 +38,37 @@ Para rodar os testes (requer Node.js 22 ou mais recente):
 npm test
 ```
 
+### Instalar direto do GitHub
+
+Quando o gerenciador pedir um pacote GitHub, use o repositório com a tag da
+versão:
+
+```text
+github:locdown2311/dsh-voice-dictation#v2.0.1
+```
+
+O pacote não precisa de build nem de dependências npm próprias; os arquivos
+versionados já são os arquivos executáveis pelo Harness.
+
+### Se a reinstalação falhar com `EPERM`
+
+Se uma instalação anterior tiver sido interrompida, pode sobrar um vínculo
+(junction) quebrado em `node_modules\@local\voice-dictation`. Feche o DeepSeek
+Harness, confirme que o caminho é um junction antigo do plugin e remova apenas
+esse vínculo antes de instalar novamente:
+
+```powershell
+# Verifique o destino antes de remover
+Get-Item "$env:DSH_PROFILE_DIR\node_modules\@local\voice-dictation" |
+  Select-Object FullName, LinkType, Target
+
+# Remove somente o junction; o destino não é apagado
+cmd /c rmdir "$env:DSH_PROFILE_DIR\node_modules\@local\voice-dictation"
+```
+
+Depois disso, instale o bundle novamente. Os arquivos-fonte do repositório não
+fazem parte desse vínculo e não devem ser removidos.
+
 ## Como usar
 
 1. No compositor, clique no ícone de microfone (ao lado do seletor de modelo).
