@@ -3,6 +3,10 @@
 Plugin do DeepSeek Harness que adiciona um microfone ao compositor para ditar
 texto no rascunho usando o **ElevenLabs Scribe Realtime**.
 
+Compatível com a linha **0.4 do DeepSeek Harness**, a partir de
+`0.4.0-alpha.1` (`engines.dsh: ^0.4.0-alpha.1`). Para DSH 0.3.x, use a versão
+anterior do plugin, [`v2.0.1`](https://github.com/locdown2311/dsh-voice-dictation/releases/tag/v2.0.1).
+
 - **Português primeiro**: começa em `Português (Brasil e Portugal)`.
 - **Outras línguas**: o menu de opções oferece 30 idiomas e `Detectar
   automaticamente`; as línguas são enviadas ao Scribe como códigos ISO.
@@ -44,7 +48,7 @@ Quando o gerenciador pedir um pacote GitHub, use o repositório com a tag da
 versão:
 
 ```text
-github:locdown2311/dsh-voice-dictation#v2.0.1
+github:locdown2311/dsh-voice-dictation#v2.1.0
 ```
 
 O pacote não precisa de build nem de dependências npm próprias; os arquivos

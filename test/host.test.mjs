@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import http from 'node:http'
 import { createVoiceDictationHost } from '../index.js'
 
@@ -241,4 +242,10 @@ test('apply registers an authenticated prefix route as an effect', () => {
     effectDisposer()
     assert.equal(disposed, true)
   })
+})
+
+test('declares support for the DSH 0.4 alpha release line in its package manifest', () => {
+  const manifest = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
+  assert.equal(manifest.version, '2.1.0')
+  assert.equal(manifest.engines.dsh, '^0.4.0-alpha.1')
 })

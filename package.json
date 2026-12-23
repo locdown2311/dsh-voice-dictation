@@ -1,6 +1,6 @@
 {
   "name": "@local/voice-dictation",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "private": true,
   "description": "Real-time voice dictation for the composer powered by ElevenLabs Scribe, with Portuguese first.",
   "type": "module",
@@ -40,5 +40,5 @@
   "scripts": {
     "test": "node --test test/host.test.mjs test/client.test.mjs"
   },
-  "engines": { "dsh": "^0.3.0-rc.4" }
+  "engines": { "dsh": "^0.4.0-alpha.1" }
 }
